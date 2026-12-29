@@ -58,10 +58,18 @@ the insights behind the numbers.
 
 | Project | Technologies | Repository |
 |---------|-------------|------------|
-| 🪔 Diwali Sales Analysis | Python, Jupyter Notebook | [View Project](https://github.com/CinePathy/Diwali-Sales-Analysis) |
+| 🛋️ IKEA Customer Analytics | Python, SQL, Power BI | [View Project](https://github.com/CinePathy/IKEA-Customer-Analytics) |
+| 🏠 Airbnb Dashboard | Power BI | [View Project](https://github.com/CinePathy/Airbnb) |
+| 💊 Tata 1mg SQL Data Analysis | SQL | [View Project](https://github.com/CinePathy/Tata-1mg-SQL-Data-Analysis) |
+| 📉 Customer Churn & Retention Analysis | Python, SQLite, Pandas, Seaborn | [View Project](https://github.com/CinePathy/Churn-Retention-Analysis) |
 | 🛍️ Zudio Annual Sales Dashboard | Excel, Pivot Tables | [View Project](https://github.com/CinePathy/Zudio-Annual-Report) |
+| 🪔 Diwali Sales Analysis | Python, Jupyter Notebook | [View Project](https://github.com/CinePathy/Diwali-Sales-Analysis) |
 | 🎵 Music Playlist Database Analysis | SQL | [View Project](https://github.com/CinePathy/SQL-Analysis-of-Music-Playlist-Database) |
 | 📊 Exploratory Data Analysis | Python, Jupyter Notebook | [View Project](https://github.com/CinePathy/Data-Science-Project-EDA) |
+| 📗 Excel Data Analytics Portfolio | Microsoft Excel | [View Project](https://github.com/CinePathy/Excel-Data-Analytics-Portfolio) |
+| 🗄️ SQL Data Analytics Portfolio | SQL | [View Project](https://github.com/CinePathy/SQL-Data-Analytics-Portfolio) |
+
+### 🔗 [Explore All My Repositories](https://github.com/CinePathy?tab=repositories)
 
 ## 📚 Currently Learning
 
